@@ -1,0 +1,9 @@
+//
+// SPDX-FileCopyrightText: Evolution X
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "FrameworkResPinnerServiceOverlay",
+    product_specific: true,
+}

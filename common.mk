@@ -390,6 +390,11 @@ PRODUCT_PACKAGES += \
     SettingsOverlayGs201
 endif
 
+ifneq ($(WITH_GMS),false)
+PRODUCT_PACKAGES += \
+    FrameworkResPinnerServiceOverlay
+endif
+
 PRODUCT_PACKAGES += \
     FrameworkResOverlayLineageGs201 \
     LineageSdkOverlayRestartGs201 \
